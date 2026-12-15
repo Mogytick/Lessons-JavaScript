@@ -1,0 +1,142 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+}
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background:  #082f49;
+    color: #f0f9ff;
+}
+.layout{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    max-width: 980px;
+    width: 100%;
+    flex-wrap: wrap;
+}
+.banner{
+    flex: 1 1 380px;
+    max-width: 480px;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #38bdf8;
+    box-shadow: 0 20px 50px #04192b80;
+    background: #0c2d48;
+}
+.banner img{
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.card{
+    flex: 1 1 360px;
+    width: 100%;
+    max-width: 460px;
+    padding: 30px;
+    border: 1px solid #38bdf8;
+    box-shadow: 0 20px 50px #04192b80;
+    background: #0c2d48;
+    border-radius: 10px;
+}
+.header-badge{
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #7dd3fc;
+}
+h1{
+    margin: 15px 0 6px 0;
+    font-size: 28px;
+    color: #4bb9ff;
+}
+.subtitle{
+    color: #ffffff;
+    margin: 0 0 25px;
+    font-size: 14px;
+}
+.field{
+    margin-bottom: 15px;
+}
+label{
+    display: block;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+input:not([type='checkbox']){
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    background: #071e30;
+    color: #fff;
+    font-size: 15px;
+    border: 1px solid #38bdf8;
+}
+input::placeholder{
+    color: #60a5fa;
+}
+input:focus-visible, button:focus-visible{
+    outline: 2px solid #7dd3fc;
+    outline-offset: 2px;
+}
+input:not([type='checkbox']).invalid{
+    border-color: #fb7185;
+}
+input:not([type='checkbox']).valid{
+    border-color: #34d399;
+}
+.hint{
+    display: block;
+    margin-top: 5px;
+    font-size: 12px;
+    color: #93c5fd;
+}
+.error{
+    display: block;
+    min-height: 15px;
+    margin-top: 5px;
+    color: #fb7185;
+    font-size: 12px;
+}
+.terms{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+}
+input[type='checkbox']{
+    accent-color: #38bdf8;
+}
+input[type='checkbox'].invalid{
+    outline: 2px solid #fb7185;
+}
+.submit{
+    width: 100%;
+    padding: 15px;
+    border: 0;
+    border-radius: 10px;
+    background: #38bdf8;
+    color: #062033;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.submit:hover{
+    background: #7dd3fc;
+    color: #041522;
+}
+#result{
+    color: #6ee7b7;
+    font-size: 14px;
+    margin: 12px 0;
+}
+#result:empty{
+    display: none;
+}

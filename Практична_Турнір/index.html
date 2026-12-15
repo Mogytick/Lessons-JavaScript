@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Турнір Bird Game 3 — Реєстрація учасників</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="layout">
+    <div class="banner">
+        <img src="image.jpg" alt="Bird Game 3">
+    </div>
+
+    <main class="card">
+        <div class="header-badge">Національний МультиІгровий Турнір(НМТ)</div>
+        <h1>Bird Game 3 Championship</h1>
+        <p class="subtitle">Офіційна заявка на участь у головному турнірі сезону</p>
+
+        <form id="tournament-form" novalidate>
+            <div class="field">
+                <label for="username">Ім'я та прізвище гравця</label>
+                <input id="username" type="text" placeholder="Наприклад, Ігор Жданов">
+                <small id="username-error" class="error"></small>
+            </div>
+
+            <div class="field">
+                <label for="email">Електронна пошта</label>
+                <input id="email" type="email" placeholder="w0nderful@example.com">
+                <small id="email-error" class="error"></small>
+            </div>
+
+            <div class="field">
+                <label for="team-name">Назва команди</label>
+                <input id="team-name" type="text" placeholder="Наприклад, NaVi">
+                <small id="team-error" class="error"></small>
+            </div>
+
+            <div class="field">
+                <label for="app-code">Код заявки</label>
+                <input id="app-code" type="text" placeholder="Наприклад, BG02">
+                <small class="hint">Формат: BG + дві цифри дня народження</small>
+                <small id="code-error" class="error"></small>
+            </div>
+
+            <div class="field terms-field">
+                <label class="terms">
+                    <input id="terms" type="checkbox">
+                    <span>Я погоджуюся з регламентом турніру Bird Game 3 та правилами fair play</span>
+                </label>
+                <small id="terms-error" class="error"></small>
+            </div>
+
+            <button class="submit" type="submit">Подати заявку на турнір</button>
+
+            <div id="result" class="success-box"></div>
+        </form>
+    </main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
